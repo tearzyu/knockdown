@@ -1,0 +1,8 @@
+knockdown-damage: 15.0       # база: урон, с которого персонаж ложится
+death-damage: 25.0           # база: урон, с которого наступает мгновенная смерть
+armor-bonus-per-point: 0.25  # рост обоих порогов за каждое очко брони
+downed-health: 2.5           # ХП лежащего игрока
+stand-up-health: 2.5         # ХП при вставании (не меньше текущего)
+down-seconds: 10
+slowness-seconds: 120
+slowness-level: 2
