@@ -1,0 +1,4 @@
+name: Knockdown
+version: 1.0
+main: ru.example.knockdown.KnockdownPlugin
+api-version: «1.20»
